@@ -1,4 +1,4 @@
-# new-api
+# Guide
 
 > v1.0.0-rc.51
 
@@ -7,6 +7,8 @@ New API 是 AI API 网关与用量管理系统, 支持私有化部署, 采用 GN
 ## 安装部署
 
 先进行部署, 部署完成启动服务后, 访问`http://服务器IP:3000`将自动引导到初始化页面. 按指引手动设置管理员账号和密码(仅首次安装需要).
+
+后续文档均以 Docker Compose 部署方式为例.
 
 ### Docker Compose 部署
 
@@ -24,11 +26,6 @@ cd new-api
 
 # 根据需要编辑 docker-compose.yml 文件
 # vim docker-compose.yml
-# 修改项包括
-# - SQL_DSN
-# - REDIS_CONN_STRING
-# - REDIS_PASSWORD
-# - POSTGRES_PASSWORD
 
 # 启动服务
 docker compose up -d

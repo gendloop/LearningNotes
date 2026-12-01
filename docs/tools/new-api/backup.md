@@ -3,7 +3,7 @@
 数据的备份和迁移包含三部分:
 * `docker-compose.yml`
 * PostgreSQL 数据库
-* 本地数据目录 `data` 和 `logs`
+* 本地数据目录 `data/` 和 `logs/`
 
 ## 备份
 
