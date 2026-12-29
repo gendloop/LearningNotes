@@ -1,3 +1,3 @@
 # OpenCode
 
-* [Summary](summary.md)
+* [Guide](guide.md)

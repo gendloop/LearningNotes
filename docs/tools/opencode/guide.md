@@ -1,4 +1,4 @@
-# OpenCode
+# Guide
 
 ## 安装
 
