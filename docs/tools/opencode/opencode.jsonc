@@ -1,0 +1,30 @@
+{
+  // 字段规范定义
+  "$schema": "https://opencode.ai/config.json",
+
+  // 默认终端
+  "shell": "E:\\UserApps\\shims\\bash.exe",
+
+  // 默认模型
+  "model": "deepseek/deepseek-flash",
+
+  // 默认智能体
+  "default_agent": "build",
+
+  // 更新策略
+  "update": "notify",
+
+  // 用户名
+  "username": "gendloop",
+
+  // 工具使用规则
+  "permissions": [
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "git status *", "effect": "allow" },
+    { "action": "shell", "resource": "git diff *", "effect": "allow" },
+    { "action": "shell", "resource": "git push *", "effect": "allow" }
+  ],
+
+  // 启用文件快照
+  "snapshots": true
+}

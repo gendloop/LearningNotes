@@ -55,6 +55,7 @@
 
   * [OpenCode](docs/tools/opencode/README.md)
     * [Guide](docs/tools/opencode/guide.md)
+    * [Config](docs/tools/opencode/config.md)
 
   * [qmake](docs/tools/qmake/README.md)
     * [Guide](docs/tools/qmake/guide.md)
