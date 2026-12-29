@@ -20,6 +20,10 @@ When adding or removing docs, update **all three**:
 2. Root `README.md` — top-level index
 3. Parent category `README.md` (e.g. `docs/tools/README.md` when adding a tool)
 
+## Git Workflow
+
+- **Never push automatically** after committing. Commit when asked; wait for an explicit push instruction.
+
 ## Content Conventions
 
 - All content is written in **Chinese** (zh-hans).
