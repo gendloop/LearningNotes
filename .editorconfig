@@ -15,6 +15,10 @@ trim_trailing_whitespace = true
 [*.{sh}]
 end_of_line = lf
 
+[*.{ps1,psm1}]
+charset = utf-8-bom
+end_of_line = crlf
+
 [*.{bat,cmd}]
 end_of_line = crlf
 
